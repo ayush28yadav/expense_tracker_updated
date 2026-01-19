@@ -1,0 +1,12 @@
+{
+    "ignore": [
+        "*.db",
+        "*.db-journal",
+        "test/*",
+        "node_modules/*"
+    ],
+    "watch": [
+        "."
+    ],
+    "ext": "js,mjs,json"
+}
